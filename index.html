@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aziz Nazarov</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      text-align: center;
+    }
+    h1 {
+      font-size: 2.5em;
+      margin-bottom: 20px;
+      letter-spacing: 2px;
+    }
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      margin-top: 20px;
+      width: 80%;
+      max-width: 300px;
+    }
+    .btn {
+      display: block;
+      padding: 15px;
+      border-radius: 10px;
+      background: #222;
+      color: #fff;
+      text-decoration: none;
+      font-size: 1.1em;
+      font-weight: bold;
+      transition: 0.3s;
+      border: 1px solid #444;
+    }
+    .btn:hover {
+      background: #444;
+      transform: scale(1.05);
+    }
+    .card {
+      font-size: 1em;
+      padding: 15px;
+      border-radius: 10px;
+      background: #333;
+      border: 1px solid #555;
+      cursor: pointer;
+    }
+  </style>
+  <script>
+    function copyCard() {
+      const cardNumber = "9860040107703080";
+      navigator.clipboard.writeText(cardNumber).then(() => {
+        alert("Номер карты скопирован: " + cardNumber);
+      });
+    }
+  </script>
+</head>
+<body>
+  <h1>Aziz Nazarov</h1>
+  <div class="links">
+    <a href="https://t.me/aziznazarovsk" class="btn">📌 Telegram</a>
+    <a href="https://www.instagram.com/aziznetrader" class="btn">📸 Instagram</a>
+    <div class="card" onclick="copyCard()">💳 9860 0401 0770 3080 (Humo)</div>
+  </div>
+</body>
+</html>
