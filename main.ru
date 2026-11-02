@@ -46,7 +46,7 @@ RU = {
         "связана с риском, а результат каждого трейдера индивидуален."
     ),
     "group": (
-        "🎓 ГРУППОВОЙ ПОТОК 2.0\n\n"
+        "🎓 ПОТОК 3.0\n\n"
         "Стоимость участия: $500.\n\n"
         "В программе — системное обучение торговому подходу: "
         "цена, время, структура, ликвидность, банковская манипуляция, "
@@ -67,7 +67,7 @@ RU = {
         "с условиями участия."
     ),
     "payment_group": (
-        "💳 ОПЛАТА — ГРУППОВОЙ ПОТОК 2.0\n\n"
+        "💳 ОПЛАТА — ПОТОК 3.0\n\n"
         "Сумма: $500\n\n"
         "💳 VISA\n"
         f"{VISA_CARD}\n"
@@ -204,7 +204,7 @@ UZ = {
         "risk bilan bog‘liq va har bir treyderning natijasi individual."
     ),
     "group": (
-        "🎓 GURUHLI OQIM 2.0\n\n"
+        "🎓 POTOK 3.0\n\n"
         "Ishtirok narxi: $500.\n\n"
         "Dastur: narx, vaqt, struktura, likvidlik, bank manipulyatsiyasi, "
         "kirishlar va pozitsiyani boshqarish bo‘yicha tizimli ta’lim.\n\n"
@@ -221,7 +221,7 @@ UZ = {
         "To‘lovdan oldin shartlar bilan tanishib, rozilik berish kerak."
     ),
     "payment_group": (
-        "💳 TO‘LOV — GURUHLI OQIM 2.0\n\n"
+        "💳 TO‘LOV — POTOK 3.0\n\n"
         "Summa: $500\n\n"
         "💳 VISA\n"
         f"{VISA_CARD}\n"
@@ -442,7 +442,7 @@ def language_keyboard():
 def menu_keyboard(lang):
     if lang == "uz":
         rows = [
-            [("🎓 Guruhli oqim 2.0 — $500", "group")],
+            [("🎓 Potok 3.0 — $500", "group")],
             [("👤 Individual mentorlik — $3,000", "individual")],
             [("🎁 Bepul material", "material")],
             [("📢 Telegram kanal", "channel")],
@@ -452,7 +452,7 @@ def menu_keyboard(lang):
         ]
     else:
         rows = [
-            [("🎓 Групповой поток 2.0 — $500", "group")],
+            [("🎓 Поток 3.0 — $500", "group")],
             [("👤 Индивидуальное наставничество — $3,000", "individual")],
             [("🎁 Бесплатный материал", "material")],
             [("📢 Telegram-канал", "channel")],
